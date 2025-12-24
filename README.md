@@ -1,0 +1,2 @@
+# Optimized-ML-Approach-for-Accurate-Detection-of-SSO-in-DFIG-Based-Wind-Turbines
+Sub-synchronous oscillations (SSO), which are a serious risk to equipment safety and grid stability have become more frequent and severe. Therefore, the implementation of efficient and accurate detection of SSO. To forecast and evaluate the stability of wind turbine systems regarding SSO, this study presents a optimized machine learning approach. 
